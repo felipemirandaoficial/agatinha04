@@ -1,143 +1,118 @@
-<?php
-$frases = [
-    "Cada momento ao seu lado é único 💖",
-    "Nosso amor cresce a cada dia 🌹",
-    "Com você, a vida é mais leve 🌟",
-    "Meu coração bate no ritmo do seu 💓",
-    "Minha felicidade tem nome: Você 😘",
-    "Você é meu sonho mais bonito ✨",
-    "Ao seu lado, tudo faz sentido 💕",
-    "Seu sorriso é minha maior alegria 😍",
-    "Amar você é meu destino 💫",
-    "Você é meu lar, onde quer que esteja 🏡❤️"
-];
-?>
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Memory Love</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="../css/signo.css" rel="stylesheet">
-<style>
-body { background: #000; color: #fff; text-align: center; overflow-x: hidden; }
-.fullscreen { position: fixed; top:0;left:0;right:0;bottom:0; background:#000; display:flex; justify-content:center; align-items:center; z-index:9999; }
-.carousel-container { margin: 0 auto; width: 99%; display:none; } /* escondido até iniciar */
-@media(min-width:768px){ .carousel-container{ width:80%; } }
-.carousel-item img{ height:60vh; object-fit:cover; border-radius:15px; }
-.carousel-caption{ background: rgba(0,0,0,0.6); padding:10px 20px; border-radius:10px; font-size:1.3rem; }
-#finalMsg{
-    display:none;
-    position:fixed;
-    top:50%;
-    left:50%;
-    transform:translate(-50%,-50%);
-    font-size:3rem;
-    color:#ff4081;
-    font-weight:bold;
-    animation: explode 2s ease forwards, glow 2s infinite alternate;
-    z-index:2000;
-    text-shadow:0 0 15px #ff4081,0 0 30px #fff;
-    text-align:center;
-}
-/* coração batendo */
-#finalMsg span{
-    display:inline-block;
-    animation: heartbeat 1s infinite;
-}
-
-@keyframes heartbeat {
-    0%,100% { transform: scale(1); }
-    25% { transform: scale(1.2); }
-    50% { transform: scale(1); }
-    75% { transform: scale(1.2); }
-}
-
-@keyframes explode{ 0%{ transform:translate(-50%,-50%) scale(0); opacity:0; } 50%{ transform:translate(-50%,-50%) scale(1.2); opacity:1; } 100%{ transform:translate(-50%,-50%) scale(1); opacity:1; } }
-@keyframes glow{ from{ text-shadow:0 0 15px #ff4081,0 0 30px #fff; } to{ text-shadow:0 0 30px #ff80ab,0 0 60px #fff; } }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="theme-color" content="#0b0b0b">
+    <title>O fim de uma ilusão</title>
+    <style>
+        :root { color-scheme: dark; }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: #0b0b0b;
+            color: #d6d3cf;
+            font-family: Georgia, "Times New Roman", serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        main {
+            width: min(100% - 48px, 760px);
+            margin: 0 auto;
+            padding: clamp(72px, 12vw, 130px) 0 56px;
+        }
+        header { padding-bottom: 48px; border-bottom: 1px solid #303030; }
+        h1 {
+            margin: 0 0 24px;
+            color: #ede9e3;
+            font-size: clamp(44px, 9vw, 82px);
+            line-height: 1.02;
+            font-weight: normal;
+            letter-spacing: -0.05em;
+        }
+        p { font-size: 17px; line-height: 1.85; margin: 0; }
+        header p { color: #a49f99; max-width: 560px; }
+        section { padding: 42px 0; border-bottom: 1px solid #303030; }
+        blockquote {
+            margin: 0 0 20px;
+            color: #e9e5df;
+            font-size: clamp(24px, 4.2vw, 36px);
+            line-height: 1.35;
+            font-style: italic;
+        }
+        h2 {
+            margin: 0 0 12px;
+            color: #c6c1ba;
+            font-size: 20px;
+            font-weight: normal;
+        }
+        .source {
+            display: block;
+            margin-top: 12px;
+            font-family: Arial, sans-serif;
+            color: #aaa49d;
+            font-size: 12px;
+            line-height: 1.6;
+            letter-spacing: 0.025em;
+        }
+        .reflection { padding-top: 22px; color: #a49f99; }
+        a { color: inherit; text-underline-offset: 3px; }
+        a:hover, a:focus-visible { color: #fff; }
+        footer { padding-top: 40px; }
+        footer p { font-size: 14px; color: #a49f99; }
+        @media (max-width: 480px) {
+            main { width: calc(100% - 40px); padding-top: 64px; }
+            section { padding: 32px 0; }
+        }
+    </style>
 </head>
 <body>
+<main>
+    <header>
+        <h1>Não existe amor.</h1>
+        <p>O que um dia pareceu eterno não resistiu à realidade.
+            Algumas histórias terminam muito antes de deixarmos de acreditar nelas.</p>
+    </header>
 
-<!-- Tela inicial -->
-<div id="startScreen" class="fullscreen">
-  <button class="btn btn-lg btn-light" onclick="startExperience()">Iniciar</button>
-</div>
+    <section aria-label="Fiódor Dostoiévski">
+        <blockquote>“Mesmo em meus sonhos subterrâneos, eu não imaginava o amor senão como uma luta.”</blockquote>
+        <h2>Fiódor Dostoiévski</h2>
+        <cite class="source">
+            Narrador de <a href="https://www.gutenberg.org/ebooks/600">Memórias do Subsolo</a> (1864), parte II, capítulo X. Tradução livre.
+        </cite>
+        <p class="reflection">Na história do homem do subsolo, o desejo de amar se confunde com orgulho,
+            domínio e incapacidade de aceitar a vulnerabilidade. A promessa de afeto cede lugar ao conflito.</p>
+    </section>
 
-<!-- Player de música -->
-<div class="container mt-3">
-  <audio id="bgMusic" controls>
-    <source src="../sound/background.mp3" type="audio/mpeg">
-    Seu navegador não suporta áudio.
-  </audio>
-</div>
+    <section>
+        <h2>Arthur Schopenhauer</h2>
+        <p>Por trás da paixão romântica, Schopenhauer identificava a vontade da espécie:
+            o indivíduo pode tomar por felicidade pessoal aquilo que serve à perpetuação da vida.</p>
+        <cite class="source"><a href="https://www.gutenberg.org/ebooks/11945">Metafísica do Amor</a> — síntese.</cite>
+    </section>
 
-<!-- Carrossel -->
-<div id="photoCarousel" class="carousel slide carousel-container" data-bs-interval="8000">
-  <div class="carousel-inner">
-    <?php for($i=1;$i<=10;$i++): ?>
-      <div class="carousel-item <?= $i==1?'active':'' ?>">
-        <img src="../img/0<?= $i ?>.jpg" alt="foto <?= $i ?>">
-        <div class="carousel-caption">
-          <p><?= $frases[$i-1] ?></p>
-        </div>
-      </div>
-    <?php endfor; ?>
-  </div>
-</div>
+    <section>
+        <h2>Friedrich Nietzsche</h2>
+        <p>“No fim, ama-se o próprio desejo, não aquilo que se deseja.”</p>
+        <cite class="source"><a href="https://www.gutenberg.org/ebooks/4363">Além do Bem e do Mal</a> (1886), § 175. Tradução livre.</cite>
+    </section>
 
-<!-- Signo Section -->
-<div id="signoSection" class="signo-section" style="display:none;">
-  <h2 class="signo-title">♈ Áries + Áries ♈</h2>
-  <p class="signo-text">Duas almas intensas, cheias de paixão e energia. 💥</p>
-  <p class="signo-text">A vida juntos nunca é monótona, cada dia é uma aventura 🚀</p>
-  <p class="signo-text">Por vezes teimosos, mas sempre leais, sempre sinceros ✨</p>
-  <p class="signo-text">E esse amor… é a chama que jamais se apaga ❤️‍🔥</p>
-</div>
+    <section>
+        <h2>François de La Rochefoucauld</h2>
+        <p>“O verdadeiro amor é como os fantasmas, de que todos falam, mas que poucos viram.”</p>
+        <cite class="source"><a href="https://wist.info/la-rochefoucauld-francois/2364/">Máximas</a>, § 76. Tradução livre.</cite>
+    </section>
 
-<!-- Mensagem final -->
-<div id="finalMsg">Eu Te Amo minha Gatinha <span>❤️</span></div>
+    <section>
+        <h2>Jean-Paul Sartre</h2>
+        <p>Na busca de ser amado, surge uma contradição: desejar a liberdade do outro e, ao mesmo tempo,
+            querer garantir que essa liberdade nos escolha.</p>
+        <cite class="source"><a href="https://plato.stanford.edu/entries/sartre/">O Ser e o Nada</a> (1943) — síntese.</cite>
+    </section>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script>
-const music = document.getElementById("bgMusic");
-const carouselEl = document.getElementById("photoCarousel");
-const signoSection = document.getElementById("signoSection");
-const finalMsg = document.getElementById("finalMsg");
-
-let carousel; // variável do carousel
-
-function startExperience(){
-  document.getElementById("startScreen").style.display="none";
-  music.play();
-
-  // mostra e inicia o carrossel
-  carouselEl.style.display="block";
-  carousel = new bootstrap.Carousel(carouselEl, {
-    interval: 10000,
-    ride: 'carousel' // aqui ele vai começar a passar automaticamente
-  });
-}
-
-// Quando terminar carrossel → mostra signo
-carouselEl.addEventListener("slid.bs.carousel", function(e){
-  let activeIndex = e.to;
-  let totalSlides = carouselEl.querySelectorAll(".carousel-item").length;
-  if(activeIndex === totalSlides-1){
-    setTimeout(()=>{
-      carouselEl.style.display="none";
-      signoSection.style.display="block";
-
-      // calcula tempo total do typewriter (aprox. 45s)
-      setTimeout(()=>{
-        signoSection.style.display="none";
-        finalMsg.style.display="block";
-      },20000);
-
-    },8000);
-  }
-});
-</script>
+    <footer>
+        <p>Este espaço está encerrado. O passado permanece onde pertence.</p>
+    </footer>
+</main>
 </body>
 </html>
